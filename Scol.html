@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Scolarité</title>
+        <meta charset="utf-8">
+        <meta name="description" content="Vous êtes ici sur la page Web d'Alexis Leguy, vous retrouvez l'ensemble de ma scolarité">
+        <meta name="keywords" content="Présentation, CV, Expérience, Bénévolat, Scolarité">
+        <meta name="author" content="Alexis Leguy">
+        <!-- La ligne ci-dessous sert à afficher la page internet depuis les divers navigateurs mobiles -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+        <link rel="stylesheet" href="style_scol.css">
+
+        <script>
+            function toggleContact() {
+                const menu = document.getElementById("contact-menu");
+                const overlay = document.getElementById("overlay-contact");
+                menu.classList.toggle("active");
+                overlay.classList.toggle("show");
+            }
+
+            document.addEventListener("DOMContentLoaded", function () {
+                const overlay = document.getElementById("overlay-contact");
+                overlay.addEventListener("click", function () {
+                    document.getElementById("contact-menu").classList.remove("active");
+                    overlay.classList.remove("show");
+                });
+            });
+        </script>
+
+    </head>
+    <body>
+           <nav class="Catalogue">
+            <div class="contact-trigger" onclick="toggleContact()">
+                Contact
+            </div>
+            <div id="contact-menu">
+                <a href="mailto:alexis.leguy@etud.univ-angers.fr" target="_blank">Mail</a>
+                <a href="tel:+33675129353" target="_blank">Téléphone</a>
+                <a href="https://www.linkedin.com/in/leguy-alexis/" target="_blank">LinkedIn</a>
+            </div>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="ExpPro.html">Expérience Pro</a></li>
+                <li><span class="Accueil">Scolarité</span></li>
+                <li><a href="benevol.html">Bénévolat</a></li>
+            </ul>
+        </nav>
+                <header>
+            <div class="hero-text">
+                <h1>Scolarité</h1>
+            </div>
+        </header>
+
+        <main>
+            <h3>IAE Angers</h3>
+            <p>Lors de l'année scolaire 2024-2025, je me suis inscrit à l'iae Angers pour réaliser une licence en troisième année de management et commerce international. J'ai eu cette chance d'avoir été accepté dans cette licence malgré le peu de profil retenu par l'école et la forte demande d'intégration des étudiants. L'exigence du niveau d'Anglais était élévée et surtout très importante, avec, de plus, une assez bonne note au test SIM (Score IAE Message).</p>
+            <p>Durant ma licence j'ai beaucoup appris. Tout d'abord il s'agissait de la première fois que je m'inscrivais à l'université avec donc beaucoup moins d'accompagnement comparé à ce que j'avais vécu lors de ma classe préparatoire. Ensuite, les enseignants privilégiaient énormement les travaux de groupe. L'un d'entre eux était un projet de fin d'année à mettre en place. Ainsi, avec mon groupe, nous avons réalisé un tournoi de Mario Kart au sein de l'école. Nous devions trouver le financement des équipements, des récompenses, des animations. Obtenir les droits de l'université pour organiser et communiquer notre tournoi. Au final, nous avons réussi à rassembler une soixantaine de participants. Mon rôle lors de ce travail était de trouver le matériel nécéssaire, puis une fois le jour arrivé, de gérer l'animation du tournoi.</p>
+            <p>Concernant mon apprentissage théorique, ayant réalisé une classe préparatoire en commerce, je connaissais beaucoup d'informations qui nous étaient enseignées. Donc ce que j'ai vraiment appris cette année là était une nouvelle façon de travailler.</p>
+
+            <h3>Monptellier Business School</h3>
+            <p>Après mes concours d'entrée réussis, j'ai intégré un programme grande école à Montpellier Business School en cursus alternant. Je tiens à préciser que dès la rentrée, je n'avais pas trouvé d'alternance mais que l'école nous laissait un délai de quatre mois pour en trouver une, sans quoi nous étions d'office inscrit pour la formation initiale. Enfin, le rythme scolaire pour cette formation était de deux semaines en école et trois semaines en entreprise, ou en recherche d'alternance.</p>
+            <p>En plus de la ville que je trouvais magnifique, j'ai adoré le temps passé en école de commerce. L'intégration, tout comme la vie étudiante est très bonne. Je voyais de nouvelle matière que je n'avais jamais étudié auparavant tel que statistiques ou encore géopolitique.</p>
+            <p>Cependant, le rêve s'est très vite arrêté car je rencontrais des difficultés pour obtenir une alternance. Avec du recul, je pense m'y être pris bien trop tard pour chercher un contrat, mais disons que la classe préapratoire me prenait vraiment beaucoup de temps l'année scolaire précédente. De plus je n'avais ni permis de conduire, ni expérience professionnelle dans le secteur, ce qui bloque encore plus le peu d'entreprises cherchant un alternant lors de cette période.</p>
+            <p>C'est pourquoi à la fin Novembre 2023 j'ai dû rompre mon contrat avec Montpellier Business School et cela malgré l'obtention d'une bourse entreprise du mérite décernée par l'école au motif du meilleur résultat académique au concours Ecricome parmis la promotion de l'école (soit environ 400 élèves)</p>
+
+            <h3>Classe préparatoire</h3>
+            <p>Lycée Chevrollier blabla</p>
+
+            <h3>Lycée Chevrollier</h3>
+            <p>Bac STMG c'est la loose mais vsy</p>
+        </main>
+        
+        <div id="overlay-contact"></div>
+    </body>

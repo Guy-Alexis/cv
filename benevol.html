@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Bénévolat</title>
+        <meta charset="utf-8">
+        <meta name="description" content="Vous êtes ici sur la page Web d'Alexis Leguy, vous retrouvez le partage de mon engagement bénévole">
+        <meta name="keywords" content="Présentation, CV, Expérience, Bénévolat, Scolarité">
+        <meta name="author" content="Alexis Leguy">
+        <!-- La ligne ci-dessous sert à afficher la page internet depuis les divers navigateurs mobiles -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+        <link rel="stylesheet" href="style_benevol.css">
+
+        
+        <script>
+            function toggleContact() {
+                const menu = document.getElementById("contact-menu");
+                const overlay = document.getElementById("overlay-contact");
+                menu.classList.toggle("active");
+                overlay.classList.toggle("show");
+            }
+
+            document.addEventListener("DOMContentLoaded", function () {
+                const overlay = document.getElementById("overlay-contact");
+                overlay.addEventListener("click", function () {
+                    document.getElementById("contact-menu").classList.remove("active");
+                    overlay.classList.remove("show");
+                });
+            });
+        </script>
+
+    </head>
+    <body>
+        <nav class="Catalogue">
+            <div class="contact-trigger" onclick="toggleContact()">
+                Contact
+            </div>
+            <div id="contact-menu">
+                <a href="mailto:alexis.leguy@etud.univ-angers.fr" target="_blank">Mail</a>
+                <a href="tel:+33675129353" target="_blank">Téléphone</a>
+                <a href="https://www.linkedin.com/in/leguy-alexis/" target="_blank">LinkedIn</a>
+            </div>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="ExpPro.html">Expérience Pro</a></li>
+                <li><a href="Scol.html">Scolarité</a></li>
+                <li><span class="Accueil">Bénévolat</span></li>
+            </ul>
+        </nav>
+                <header>
+            <div class="hero-text">
+                <h1>Bénévolat</h1>
+            </div>
+        </header>
+
+        <main>
+            <h3>Restaurants du Coeur, Angers</h3>
+            <p>Depuis Février 2024, je me suis engagé auprès de l'association des Restaurants du Cœur à Angers. Pour être plus précis, comme l'association agit sur l'ensemble du territoire national, elle est divisée en 11 délégations régionales qui ont pour rôle de mettre en relation les 112 associations départementales avec les entrepôts régionaux et aussi, l'association nationale. Lors de mes premiers mois au sein de l'association, j'ai eu la chance d'obtenir un contrat de service civique dans lequel, les missions que je devais assurer étaient d'assurer la distribution de denrées alimentaires et hygiénique auprès des personnes accueillies, mais aussi de participer à un accueil de jour auprès de ces même personnes qui sont dans la situation d'une famille avec enfants en bas âge. Plus précisément, l'accueil de jour ouvre de 9h30 jusqu'à 16h30 et permet d'accompagner au mieux l'ensemble des personnes inscrites qu'il s'agisse de les informer sur leur droit, de les orienter vers des structures pouvant les héberger temporairement la nuit, ou encore de leur proposer un repas tous les midis (réalisé par l'équipe bénévole et personnes accueillies). On recense en moyenne une trentaine de couverts par jour.</p>
+            <p>Comme l'experience m'a beaucoup plus et que mon intégration au sein de l'association s'est très bien réalisé, j'ai décidé de m'engager en tant que bénévole cette fois-ci dans le même centre de distribution que celui où j'exerçais durant mon service civique. Mes missions étaient donc quasiment les même à la différences que je passais bien moins de temps dans l'association.</p>
+            <p>Enfin, grâce à mon stage réalisé en logistique dans l'entrepôt de l'association départementale du Maine-Et-Loire, dont je vous invite à prendre connaissance sur la page dédiée aux expériences professionnelles, j'ai eu l'occasion de découvrir les autres activités des restaurants du coeur. Ainsi, en dehors du cadre de mon stage, j'ai participé à l'activité des Restos Bus dans laquelle nous distribuons des repas auprès d'une population très précaire, les "gens de la rue". A la fin de mon stage, j'ai aussi eu l'occasion de revenir dans le même entrepôt pour y assurer les mêmes missions mais dans un cadre purement bénévole, suite à un appel à la mobilisation bénévole du responsable des lieux.</p>
+
+            <h3>Association la Forme Pour Tous, Angers</h3>
+            <p>En Septembre 2020, j'ai rejoins en tant que bénéficiaire cette association sportive dans laquelle j'avais accès à une salle de musculation à moindre coûts financier. Avec la volonté de faire profiter de ce service à toute la communauté de mon quartier résidenciel à Angers (Monplaisir précisemment), j'ai assisté le dirigeant de cette association à réaliser certaines tâches de manière ponctuelle.</p>
+            <p>Par exemple, lors de vide grenier ou de fête culturelle de quartier, nous tenions un stand de nourriture et d'information dans le but de renforcer le contact entre les habitants angevins et de pouvoir les informer sur l'accessibilité du sport en partie grâce à l'association.</p>
+        </main>
+        
+        <div id="overlay-contact"></div>
+    </body>

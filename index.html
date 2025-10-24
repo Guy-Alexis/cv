@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Alexis Leguy</title>
+        <meta charset="utf-8">
+        <meta name="description" content="Vous êtes ici sur la page Web d'Alexis Leguy, vous y retrouverez un ensemble d'information me concernant">
+        <meta name="keywords" content="Présentation, CV, Expérience, Bénévolat, Scolarité">
+        <meta name="author" content="Alexis Leguy">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+        <link rel="stylesheet" href="style_index.css">
+
+        <script>
+            function toggleContact() {
+                const menu = document.getElementById("contact-menu");
+                const overlay = document.getElementById("overlay-contact");
+                menu.classList.toggle("active");
+                overlay.classList.toggle("show");
+            }
+
+            document.addEventListener("DOMContentLoaded", function () {
+                const overlay = document.getElementById("overlay-contact");
+                overlay.addEventListener("click", function () {
+                    document.getElementById("contact-menu").classList.remove("active");
+                    overlay.classList.remove("show");
+                });
+            });
+        </script>
+
+
+        <!--Ca va etre a supprimer ça c'est juste pour le titre de bienvenue-->
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                const title = document.querySelector('.animated-title');
+                if (!title) return;
+
+                const text = title.textContent.trim().replace(/\s+/g, ' ');
+                title.textContent = '';
+                let i = 0;
+
+                text.split(' ').forEach((word) => {
+                    const w = document.createElement('span');
+                    w.className = 'word';
+                    for (const ch of word) {
+                        const s = document.createElement('span');
+                        s.className = 'char';
+                        s.textContent = ch;
+                        s.style.setProperty('--i', i++);
+                        w.appendChild(s);
+                    }
+                    title.appendChild(w);
+                });
+
+                function play() {
+                    title.classList.remove('animate');
+                    void title.offsetWidth;
+                    title.classList.add('animate');
+                }
+
+                play();
+
+                const styles  = getComputedStyle(title);
+                const speed   = parseFloat(styles.getPropertyValue('--speed'))   || 0.28;
+                const stagger = parseFloat(styles.getPropertyValue('--stagger')) || 0.06;
+                const pause   = parseFloat(styles.getPropertyValue('--pause'))   || 1.2;
+                const nChars  = title.querySelectorAll('.char').length;
+
+                const cycle = nChars * stagger + speed + pause;
+                setInterval(play, cycle * 1000);
+            });
+        </script>
+
+    </head>
+
+    <body>
+        <nav class="Catalogue">
+            <div class="contact-trigger" onclick="toggleContact()">
+                Contact
+            </div>
+            <div id="contact-menu">
+                <a href="mailto:alexis.leguy@etud.univ-angers.fr" target="_blank">Mail</a>
+                <a href="tel:+33675129353" target="_blank">Téléphone</a>
+                <a href="https://www.linkedin.com/in/leguy-alexis/" target="_blank">LinkedIn</a>
+            </div>
+            <ul>
+                <li><span class="Accueil">Accueil</span></li>
+                <li><a href="ExpPro.html">Expérience Pro</a></li>
+                <li><a href="Scol.html">Scolarité</a></li>
+                <li><a href="benevol.html">Bénévolat</a></li>
+            </ul>
+        </nav>
+
+        <header>
+            <div class="hero-text">
+                <h1 class="animated-title">Bienvenue sur mon site Internet</h1>
+            </div>
+        </header>
+
+        <main>
+            <section class="présentation">
+                <h3>Qui suis-je ?</h3>
+                <p>
+                    Bienvenue à vous sur mon site personnel! Je m'appelle Alexis Leguy et si vous êtes ici, c'est que, sans doute, vous souhaitez en connaître davantage à mon sujet. Alors merci de votre curiosité.
+                </p>
+                <p>
+                    Je suis étudiant en première année de master Management et Commerce International à l'IAE Angers. Cela fait maintenant six ans que je baigne dans l'apprentissage des sciences de gestion, depuis la classe de première. C'est assez marrant, je ne pensais pas que cela remonterait autant avant d'écrire ce paragraphe. J'ai décidé de créer mon propre site internet afin de me présenter de manière originale aux recruteurs intéressés par mon profil.
+                    Depuis la création de mon premier CV, j'ai toujours voulu un document qui me ressemble. Mais avec les systèmes de tri (intelligence artificielle, mots-clés), l'originalité est souvent mise de côté. Ainsi, la création d'un site internet que je peux alimenter sous forme de blog EST l'authenticité que je souhaite partager avec une plus grande liberté que sur un simple CV.
+                </p>
+                <p>
+                    À l'origine, je ne connaissais pas du tout le langage informatique. Je me suis formé en autodidacte en HTML et CSS grâce aux vidéos YouTube de <a href="https://www.youtube.com/@grafikart" target="_blank">Grafikart.fr</a> ainsi qu'au site <a href="https://developer.mozilla.org/fr/" target="_blank">developer.mozilla.org</a>. J'ai conscience des améliorations possibles, comme l'ajout de JavaScript, mais je préfère rester centré sur l’essentiel : vous montrer combien je m'investis dans mes projets. Alors, pour les plus connaisseurs, j'ai utilisé l'intelligence artificielle générative pour me générer un script codé en JS.
+                </p>
+            </section>
+
+            <section class="CV">
+                <h4>Sans plus attendre vous retrouverez ci-dessous mon CV numérique.</h4>
+                <div class="responsive-container">
+                    <iframe title="Mon CV" src="img-code/Cv-AlexisLeguy.pdf#navpanes=0"></iframe>
+                </div>
+            </section>
+
+            <section class="CVvidéo">
+                <h4>Voici mon CV vidéo</h4>
+                <p>J'ai décidé aussi de vous présenter un CV vidéo pour que vous puissez me découvrir et y rajouter une touche bien plus humain qu'un CV écrit en y rajoutant une touche d'originalité en plus. <em>Par ailleurs j'ai conscience que les CV que je vous présente soient génériques et pas spécifique à une organisation en particulier. A voir si je dis ca dans mon CV vidéo</em></p>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/aJ3-DEUEI8Q?si=iRXhRdLq7fmbycbo" title="YouTube video player"  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </section>
+
+        </main>
+        <footer>
+            <section class="future">
+                <h4>La suite</h4>
+                <p>
+                    Mes études arrivent bientôt à terme pour le moment, et cela, malgré mon épistémophilie qui, elle ne va pas cesser. Je me dois de vous partager que je n'ai pas une envie de carrière précise. Comme vous aurez pu le remarquer en navigant sur mon site, je fais preuve d'une forte curiosité. Je m'intéresse à beaucoup de concepts. De fait, j'ai cette chance de vouloir m'orienter vers divers entreprises, divers secteurs et divers métiers. Alors je n'ai pas une perspective d'avenir à proprement parlé mais plusieurs qui évoluent au fil du temps. Au moment où je rédige ces lignes mon envie est la suivante :
+                </p>
+                <p>
+                    Ayant contribué un certain temps dans l'association des Restaurants du Cœur à Angers et souhaitant mettre à profit mes compétences pour ce genre d'association, mon souhait est de pouvoir travailler en tant que chargé de mécénat dans ces organisations. Cependant, je suis conscient de l'importance à l'expérience professionnelle que peuvent exiger ces associations, c'est pourquoi, une fois diplômé je tends à travailler pour une entreprise privée afin d'enrichir au maximum mes expériences mais aussi afin de pouvoir développer mon réseau personnel.
+                </p>
+                <p> 
+                    Cependant, j'ai aussi l'envie de m'orienter vers le milieu de la restauration avec pour objectif final d'ouvrir mon propre restaurant, collaborer avec des amis passionés de ce milieu et qui peuvent contribuer à la réalisation de ce rêve en ayant des postes précis. Pour faire très simple, le restaurant en question devra respecter une exigence environnementale tout en s'adaptant au pouvoir d'achat des ménages. Ne pas avoir une carte de restaurant fixe, mais variable en fonction des arrivages et du gaspillage.
+                </p>
+                <p>
+                    Au final, je me contente seulement de suivre mes envies tout cela peut évoluer et rien n'est figé. Une seule chose est sûre: c'est que ma passion et mes rêves sont comme le temps, rien ne peut les arrêter. Et il en sera ainsi, tant que je continuerai à découvrir ce vaste mon qui nous entoure.
+                </p>
+                <p>A très vite!</p>
+                <p>Alexis LEGUY</p>
+            </section>
+        </footer>
+        <div id="overlay-contact"></div>
+    </body>
+</html>

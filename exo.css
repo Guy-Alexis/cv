@@ -1,0 +1,33 @@
+/*
+h1{
+    color: rgb(255, 0, 0);
+}
+
+/*Ici j'ai sélectionné uniquement une section de mes documents qui s'appelle introduction.*/
+/*
+.introduction{
+    color: blue;
+}
+
+/*T'as du CSS a appliquer sur tes liens et ça c'est cool. Le plus important c'est qu'il faut que tu différencies tes liens externes et internes. Après t'utilises tes class et ça marche encore mieux*/
+/*Typiquement ici, tu mets une class pour tes liens externe et tu fais le meme code que pour le ".introduction"*/
+/*
+a[href="img-code/Cv-AlexisLeguy.pdf"]{
+    color: blueviolet;
+}
+
+/*On peut enchaine plusieur balises de CSS, le a utilise seulement le a*/
+/*
+.mail a,
+.tel a,
+.linkedin a{
+    color: greenyellow;
+}
+
+/*a:hover sert juste au fait que quand tu survolles ton lien, ici en l'occurence ca va changer de couleur*/
+/*
+.mail a:hover,
+.tel a:hover,
+.linkedin a:hover{
+    color: rgb(189, 24, 126);
+}

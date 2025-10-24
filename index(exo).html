@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Alexis Leguy</title>
+        <meta charset="utf-8">
+        <meta name="description" content="Vous êtes ici sur la page Web d'Alexis Leguy, vous y retrouverez un ensemble d'information me concernant">
+        <meta name="keywords" content="Présentation, CV, Expérience, Bénévolat, Scolarité">
+        <meta name="author" content="Alexis Leguy">
+        <!-- La ligne ci-dessous sert à afficher la page internet depuis les divers navigateurs mobiles -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+
+        <!--On peut mettre du CSS direct en head avec la fonction suivante. Ca va s'appliquer pour tous les h2 mais tu peux appliquer à un seul élément (look en bas).-->
+        <style>
+        h2{
+            color: red;
+        }
+        </style>
+        <!--La dernière soluce est de créer une balise link pour faire son CSS sur une autre page-->
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <table>
+                <tr>
+                    <td colspan="3"><h3>Contact</h3></td>
+                </tr>
+                <tr>
+                    <th class="mail"><a href="mailto:alexis.leguy@etud.univ-angers.fr" target="_blank"><img src="img-code/mail.png" alt="adresse mail">Mail</a></th>
+                    <th class="tel"><a href="tel:+33675129353" target="_blank"><img src="img-code/phone.png" alt="Numéro de téléphone">Telephone</a></th>
+                    <th class="linkedin"><a href="https://www.linkedin.com/in/leguy-alexis/" target="_blank"><img src="img-code/lknd.png" alt="linkedin">LinkeDin</a></th>
+                </tr>
+            </table>
+        </header>
+
+        <section class="introduction">
+            <h1>Bienvenue sur mon site Internet</h1>
+            <!--Le format jpg est utile pour les photos. Le format png est utile pour les formes, logo et transparence enfin la balise width défini la largeur et heigh la hauteur-->
+            <img src="img-code/sonic.jpeg" alt="photo de sonic à modifier mmdrr" width="1500" height="700">
+            <p>En navigeant sur ce site, vous vous apprêtez à en découvrir plus sur mon profil. J'ai essayé d'être le plus exhaustif possible mais si vous avez besoin d'un renseignement, n'hésitez pas à me contacter dans la rubrique <span>"Contact"</span>. Bonne visite !</p>
+        </section>
+
+        <nav class="Catalogue">
+            <ul>
+                <li>Catalogue</li>
+                <li>Accueil</li>
+                <li><a href="ExpPro.html">Expérience Pro</a></li>
+                <li><a href="Scol.html">Scolarité</a></li>
+                <li><a href="benevol.html">Bénévolat</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="présentation">
+                <h3>Qui suis-je ?</h3>
+                <p>Bienvenue à  vous sur mon site personel ! Je m'appelle Alexis Leguy et si vous êtes ici, c'est que, sans doute vous souhaitez en connaître davantage à mon sujet. Alors merci de votre curiosité. Pour m'introduire assez rapidement, je suis étudiant de master en première année de management et commerce international à l'IAE Angers. Je baigne dans l'apprentissage théorique des sciences de gestion depuis ma classe de première et terminale, il y a maintenant 6 ans. C'est assez marrant je ne pensais pas que cela remonterait autant avant d'écrire ce paragraphe. J'ai eu l'idée de réaliser mon propre site internet afin de pouvoir me présenter au mieux auprès des potentiels recruteurs intéressés par mon profil. Depuis la création de mon premier Curriculum Vitae j'ai toujours voulu créer un document original qui pouvait me représenter. Or, il est difficile de casser les codes pour un CV dans mon domaine de recherche. Encore plus avec l'utilisation de l'intelligence artificelle qui trie tous les CV envoyés en fonction non pas de cette originalité mais en fonction de mots-clés, puis en fonction de l'expérience du candidat et de ses formations. C'est dans cette compréhension du monde qui m'entoure que j'ai repensé totalement mon CV. Mais comme vous le voyez, l'originalité n'y est plus, il s'agit purement d'une photographie, d'un bilan de mon vécu, de mes expériences. En réalité, je pense qu'il n'y a marque de ma personne adns ce document. Ainsi la création d'un site internet que je peux alimenter sous forme de blog <span>EST</span> l'authenticité que je souhaite partage avec une plus grande liberté que sur un simple CV. Par ailleurs, il faut savoir qu'à l'origine de cette idée je ne connaissais pas du tout le language informatique. Je me suis formé en autodidacte en HTML et CSS grâce aux vidéos youtube de <a href="https://www.youtube.com/@grafikart" target="_blank">Grafikart.fr</a> ainsi qu'au site internet de <a href="https://developer.mozilla.org/fr/" target="_blank">https://developer.mozilla.org/fr/</a>. J'ai conscience de l'amélioration possible de ce site, notamment via l'utilisation du JavaScript. Cependant, étant donné que je ne souhaite pas plus que cela à me spécialiser dans l'informatique, je laisse cette amélioration de côté. Je veux vous montrer à quel point mon investissement dans les projets que je mène est important.</p>
+            </section>
+
+            <section class="CV">
+                <h4>Sans plus attendre vous retrouverez ci-dessous mon CV numérique.</h4>
+                <!--L'élément iframe j'explique plus bas mais j'ai des infos a ajt. Le #navpanes=0 dans le lien permet de cacher les panneaux latéreaux (le truc gris a coté du CV) (d'où le # qui le rend propre à ce document genre).-->
+                <iframe title="Mon CV" src="img-code/Cv-AlexisLeguy.pdf#navpanes=0" width="1048" height="800"></iframe>
+            </section>
+
+            <section class="CVvidéo">
+                <h4>Voici mon CV vidéo</h4>
+                <p>J'ai décidé aussi de vous présenter un CV vidéo pour que vous puissez me découvrir et y rajouter une touche bien plus humain qu'un CV écrit en y rajoutant une touche d'originalité en plus. <em>Par ailleurs j'ai conscience que les CV que je vous présente soient génériques et pas spécifique à une organisation en particulier. A voir si je dis ca dans mon CV vidéo</em></p>
+                <!--Bon la c'est un lien de partage depuis youtube ducoup c'est un truc automatique j'ai pas cooked ça-->
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/aJ3-DEUEI8Q?si=iRXhRdLq7fmbycbo" title="YouTube video player"  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </section>
+
+        </main>
+        <footer>
+            <section class="future">
+                <h4>Au final</h4>
+                <p><strong>Parler de la vision future perspective d'avenir</strong></p>
+            </section>
+        </footer>
+
+        <hr>
+        <!--Ici on va faire des tests CSS. Typiquement tu peux l'associer à chaque balise mais c'est plus relou-->
+        <p style="color: red;">Salut</p>
+        <p>Comment ça va ?</p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus iste culpa accusamus, est quasi quidem, perspiciatis maxime omnis pariatur rerum vitae, esse accusantium suscipit adipisci sequi molestiae tenetur quis dignissimos!
+            <!--br ça permet de faire un retour à la ligne, y a pas besoins de fermer cette balise. Strong permet de mettre en gras, la balise em permet de mettre en italique un texte. Après c'est vraiment pour ton code pcq si tu veux faire de l'esthétisme autrement tu vois ça en CSS-->
+            <br>Lorem, ipsum <strong>dolor sit</strong> amet consectetur adipisicing elit. Recusandae voluptate voluptas at eius, facilis, deserunt molestias ipsa suscipit voluptatibus iusto consequuntur. Non illum dolore id ullam dolor, sapiente quasi vitae?
+            <br>Lorem ipsum <em>dolor sit</em> amet consectetur adipisicing elit. Ut, modi nihil. Vel incidunt vero recusandae, exercitationem quos blanditiis repellat assumenda! Fuga inventore neque ullam magni consectetur eius minima animi vero.
+        </p>
+         <!--ul permet de faire une liste non-ordonée (si tu veux qu'elle soit ordonnée tu mets ol (allez lyon t'sais le relou...)) et li permet d'identifier les éléments de la liste-->
+        <ul>
+            <li>
+                Préparation du poulet
+                <ol>
+                    <li>Sortez le poulet du frigo</li>
+                    <li>Sah jsp quoi écrire dcp je copie l'autre fou</li>
+                    <li>Brf clc son resto de merde</li>
+                    <li>Fin de la liste</li>
+                </ol>
+            </li>
+            <li>second élément</li>
+        </ul>
+        <!-- l'élément table permet de créer un tableau, tr permet de créer une nouvelle ligne, td permet de créer une nouvelle ligne et th au lieu de td permet de créer un nouvel en-tête-->
+        <table>
+            <!--l'attribut colspan permet de faire en sorte d'avoir deux colonnes pour une unique cellule de la même manière l'attribut rowspan permet de prendre plusieurs ligne au lieu d'une seule-->
+            <tr>
+                <th colspan="2">Menu</th>
+            </tr>
+            <tr>
+                <td>Repas</td>
+                <td>Prix</td>
+            </tr>
+            <tr>
+                <td>Steak Frite</td>
+                <td>12€</td>
+            </tr>
+        </table>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nom du produit</th>
+                    <th>Prix HT</th>
+                    <th>Quantité</th>
+                    <th>Prix TTC</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Fish & Chips</td>
+                    <td>20</td>
+                    <td>1</td>
+                    <td>24</td>
+                </tr>
+                <tr>
+                    <td>Moule marinières</td>
+                    <td>14</td>
+                    <td>2</td>
+                    <td>16.8</td>
+                </tr>
+                <tr>
+                    <td>Dom perignon 70cl</td>
+                    <td>52</td>
+                    <td>1</td>
+                    <td>62.4</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="2" rowspan="2"></td>
+                    <th>Total</th>
+                    <td>100</td>
+                </tr>
+                <tr>
+                    <th>Total TTC</th>
+                    <td>120</td>
+                </tr>
+            </tfoot>
+        </table>
+        <!-- la balise hr sert à faire une grosse ligne horizontale, c'est une balise vide pas besoin de la fermer-->
+        <hr>
+        <!-- TRUC SUPER COOL SA MERE IFRAME en gros ca permet de charger une autre page dans ta page pour afficher ton CV c'est quand même sympa de bz et même pour ta video que tu vas host depuis youtube, faut que t'ailles dans partage de la vidéo puis intégrer, après renseigne toi sur les différents attributs-->
+    </body>
+</html>
+<!--Bon à savoir en plus. Certains caractères comme & ou <> s'affichent sur ta page avec une formule spéciale, dcp faut que tu cherches. Comme le fait de mettre des espaces entre plusieurs mots. C'est cool quand t'es guez en CSS-->
+<!--La balise TARGET="_blank" permet d'ouvrir un lien sur une autre page internet-->
+<!--La balise header main et footer permet de structurer ton doc c'est mieux-->
+<!--La balise <section class=""> permet de structurer et d'identifier ta partie pour ton CSS c'est pour ça que class lui donne un nom enft-->
+<!--La balise <nav> a exactement le même rôle que section mais d'un point de vue sémantique c'est mieux de mettre nav pour une barre de navigation entre différentes pages-->
+<!-- Enft techniquement les trois dernières phrases au dessus peuvent simplement être remplacer par des div (qui identifient tes parties du site), le truc c'est qui au mieux c'est adapté, au moins je vais galérer avec le CSS-->
